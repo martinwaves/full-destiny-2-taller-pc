@@ -163,6 +163,6 @@ nada" cuando en realidad nunca reinició.
 
 ---
 
-*Destiny 2 · Actualizado 2026-12-01 · Compartido bajo licencia MIT*
+*Destiny 2 · Actualizado 2026-12-03 · Compartido bajo licencia MIT*
 
-<!-- rev 2026-12-01 -->
+<!-- rev 2026-12-03 -->
